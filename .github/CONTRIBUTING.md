@@ -6,18 +6,13 @@ Thank you for your interest in contributing to Link-in-Bio! This document provid
 
 When you fork this repository, there are a few important things to note:
 
-### Custom Domain Setup
+### Publishing Your Fork
 
-This repository includes a CNAME file that points to `bio.one13.me`. When you fork the repository, you'll need to:
+The `main` branch is the full template. The `forward-to-apps-page` branch only forwards our own page to our website, so you don't need it.
 
-1. **Remove or Update the CNAME File**
-   - Delete the CNAME file if you don't plan to use a custom domain
-   - Or update it with your own custom domain if you have one
-
-2. **GitHub Pages Configuration**
-   - Go to your fork's Settings > Pages
-   - If you removed the CNAME file, your site will be available at `username.github.io/link-in-bio`
-   - If you added your own CNAME, make sure to configure your domain's DNS settings
+1. Go to your fork's **Settings > Pages** and publish the `main` branch from the `/ (root)` folder.
+2. Your site will be available at `username.github.io/link-in-bio`.
+3. To use your own domain, enter it under **Custom domain** and configure your domain's DNS settings.
 
 ### Local Development
 

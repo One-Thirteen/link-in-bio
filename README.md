@@ -4,6 +4,8 @@ A modern, responsive, and customizable link-in-bio page built with HTML, CSS, an
 
 ![One Thirteen Link-in-Bio](/img/screenshot.png)
 
+> **Note:** The `main` branch is the full link-in-bio template, and it's the one to fork or clone. Our own page, [bio.o13.link](https://bio.o13.link), now forwards to [onethirteen.co/apps](https://onethirteen.co/apps) and is published from the `forward-to-apps-page` branch.
+
 ## Features
 
 - 🎨 **Dark/Light Mode** - Automatic theme switching based on system preferences with manual override
@@ -42,17 +44,11 @@ cd link-in-bio
 
 3. Open `index.html` in your browser or serve it using a local server.
 
-### Important Note for Forking
+### Publishing Your Fork
 
-This repository includes a CNAME file for GitHub Pages configuration. When forking this repository:
-
-1. **Remove or Update the CNAME File**
-   - Delete the CNAME file if you don't plan to use a custom domain
-   - Or update it with your own custom domain if you have one
-
-2. **GitHub Pages Setup**
-   - Your site will be available at `username.github.io/link-in-bio` by default
-   - If using a custom domain, configure it in your fork's Settings > Pages
+1. In your fork, go to **Settings > Pages** and publish the `main` branch from the `/ (root)` folder.
+2. Your site will be available at `username.github.io/link-in-bio` by default.
+3. To use your own domain, enter it under **Custom domain** on the same page.
 
 For detailed instructions on forking and contributing, please see [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
